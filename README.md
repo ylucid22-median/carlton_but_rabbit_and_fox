@@ -1,6 +1,6 @@
 Carlton 3D Desktop Pet
 
-基于 **Electron + Three.js** 制作的《明日方舟》干员莫菲丝召唤物「卡尔顿」实时 3D 桌面宠物的同人二创作品。
+基于 **Electron + Three.js** 制作的《明日方舟》干员莫菲丝召唤物「卡尔顿」的形象制作的 3D 桌面宠物的同人二创作品，并基于两位明日方舟up主的同人形象进行改色。
 
 
 ## 🖱️ 操作说明
@@ -11,7 +11,7 @@ Carlton 3D Desktop Pet
 - **鼠标右键**：打开功能菜单（切换慢放 / 恢复默认大小 / 退出桌宠）
 
 ## 📥 普通玩家下载使用
-不需要安装任何开发环境！请点击本仓库右侧的 **[Releases](../../releases)** 页面，下载最新的 `CarltonPet3D-v1.0.0-win-x64.zip`，解压后直接双击 `CarltonPet3D.exe` 即可运行。
+不需要安装任何开发环境，请点击本仓库右侧的 **[Releases](../../releases)** 页面，下载最新的 `CarltonPet3D-v1.0.0-win-x64.zip`，解压后直接双击 `CarltonPet3D.exe` 即可运行。
 
 > **提示**：由于个人免费开源作品未购买商业数字签名，首次运行如遇 Windows SmartScreen 拦截提示，点击「更多信息」→「仍要运行」即可。
 
