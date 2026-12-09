@@ -1,0 +1,12 @@
+# Dependencies & build outputs
+node_modules/
+desktop_pet_3d/node_modules/
+dist/
+desktop_pet_3d/dist/
+*.exe
+*.zip
+
+# Blender backups & OS files
+*.blend1
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+{
+  "name": "carlton-3d-pet",
+  "version": "1.0.0",
+  "description": "Carlton 3D desktop pet (Electron + three.js)",
+  "main": "main.js",
+  "author": "carlton",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron ."
+  },
+  "build": {
+    "appId": "com.carlton.pet3d",
+    "productName": "CarltonPet3D",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "renderer.js",
+      "lib/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": "portable"
+    },
+    "portable": {
+      "artifactName": "CarltonPet3D.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  }
+}
